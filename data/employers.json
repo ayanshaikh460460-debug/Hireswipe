@@ -1,0 +1,56 @@
+[
+    {
+        "user_id": 2,
+        "company": "Demo Company",
+        "logo": null,
+        "logo_name": null,
+        "location": "",
+        "industry": "",
+        "id": 1
+    },
+    {
+        "user_id": 3,
+        "company": "Demo Company",
+        "logo": null,
+        "logo_name": null,
+        "location": "",
+        "industry": "",
+        "id": 2
+    },
+    {
+        "user_id": 4,
+        "company": "Patel & Sons Textiles",
+        "logo": null,
+        "logo_name": null,
+        "location": "Ahmedabad",
+        "industry": "Finance",
+        "id": 3
+    },
+    {
+        "user_id": 5,
+        "company": "Shreeji Logistics",
+        "logo": null,
+        "logo_name": null,
+        "location": "Vatva GIDC",
+        "industry": "Logistics",
+        "id": 4
+    },
+    {
+        "user_id": 6,
+        "company": "Hotel Kalyan",
+        "logo": null,
+        "logo_name": null,
+        "location": "SG Highway",
+        "industry": "Hospitality",
+        "id": 5
+    },
+    {
+        "user_id": 7,
+        "company": "BrightPixel Studio",
+        "logo": null,
+        "logo_name": null,
+        "location": "Remote",
+        "industry": "Design",
+        "id": 6
+    }
+]

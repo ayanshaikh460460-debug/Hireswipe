@@ -1,0 +1,86 @@
+[
+    {
+        "email": "demo.employee@foremploye.com",
+        "phone": "+91 90000 00000",
+        "password_hash": "$2y$10$A\/aMENTyryP9yashtCmuAem0ijLvIhTgYjC9w6Q7SuTF98n3Ci5qG",
+        "phone_verified": true,
+        "id": 1
+    },
+    {
+        "email": "demo.employer@foremploye.com",
+        "phone": "+91 90000 00000",
+        "password_hash": "$2y$10$XkfkIbS7AQ8YivrsZLQhDe.tALhrBBapm2j8Yo.JGYe7wTRKuufHa",
+        "phone_verified": true,
+        "id": 2
+    },
+    {
+        "email": "demo.both@foremploye.com",
+        "phone": "+91 90000 00000",
+        "password_hash": "$2y$10$ooOKPgNsWzB7PLNnhyd0aO\/pmL4pQmKNROfw9ixFaumN\/tOvNfrTW",
+        "phone_verified": true,
+        "id": 3
+    },
+    {
+        "email": "hiring1@demo.foremploye.local",
+        "phone": "",
+        "password_hash": null,
+        "phone_verified": true,
+        "id": 4
+    },
+    {
+        "email": "hiring2@demo.foremploye.local",
+        "phone": "",
+        "password_hash": null,
+        "phone_verified": true,
+        "id": 5
+    },
+    {
+        "email": "hiring3@demo.foremploye.local",
+        "phone": "",
+        "password_hash": null,
+        "phone_verified": true,
+        "id": 6
+    },
+    {
+        "email": "hiring4@demo.foremploye.local",
+        "phone": "",
+        "password_hash": null,
+        "phone_verified": true,
+        "id": 7
+    },
+    {
+        "email": "candidate1@demo.foremploye.local",
+        "phone": "",
+        "password_hash": null,
+        "phone_verified": true,
+        "id": 8
+    },
+    {
+        "email": "candidate2@demo.foremploye.local",
+        "phone": "",
+        "password_hash": null,
+        "phone_verified": true,
+        "id": 9
+    },
+    {
+        "email": "candidate3@demo.foremploye.local",
+        "phone": "",
+        "password_hash": null,
+        "phone_verified": true,
+        "id": 10
+    },
+    {
+        "email": "candidate4@demo.foremploye.local",
+        "phone": "",
+        "password_hash": null,
+        "phone_verified": true,
+        "id": 11
+    },
+    {
+        "email": "candidate5@demo.foremploye.local",
+        "phone": "",
+        "password_hash": null,
+        "phone_verified": true,
+        "id": 12
+    }
+]
